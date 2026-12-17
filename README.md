@@ -2,6 +2,9 @@
 
 做 C++、三维几何和模型实验。
 
+
+<img src="assets/profile-cover.jpg" alt="蓝发角色插画" width="100%">
+
 ## 最近在做
 
 **[在 Jetson 上复现 Roll-JEPA](https://github.com/xianshena/roll-jepa-jetson)**。在 LIBERO 仿真里，四个训练见过的任务跑了 20 次，全部成功；四个没见过的任务跑了 20 次，全部失败。[录像和实验权重](https://github.com/xianshena/roll-jepa-jetson/releases/tag/v0.1.0)
